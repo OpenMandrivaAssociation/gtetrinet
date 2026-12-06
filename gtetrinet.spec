@@ -34,8 +34,8 @@ Its features include:
 
 %prep
 %setup -q
-%patch0 -p0
-%patch1 -p0
+%patch 0 -p0
+%patch 1 -p0
 
 %build
 %configure2_5x --enable-detach --enable-ipv6
